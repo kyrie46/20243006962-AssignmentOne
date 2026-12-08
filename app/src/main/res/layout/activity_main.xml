@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/banner_height">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/img_main_banner"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/main_title" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="@string/main_title"
+            android:textColor="@color/white"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:padding="@dimen/padding_medium" />
+    </FrameLayout>
+
+    <GridLayout
+        android:id="@+id/buttonGrid"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:padding="@dimen/padding_small">
+
+        <LinearLayout
+            android:id="@+id/btnFacilities"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_gravity="fill"
+            android:layout_margin="@dimen/padding_small"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/btn_selector"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="@dimen/button_icon_size"
+                android:layout_height="@dimen/button_icon_size"
+                android:src="@drawable/img_btn_facilities"
+                android:contentDescription="@string/btn_facilities" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_facilities"
+                android:textColor="@color/white"
+                android:textSize="@dimen/button_label_size"
+                android:layout_marginTop="@dimen/padding_small" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnEvents"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_gravity="fill"
+            android:layout_margin="@dimen/padding_small"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/btn_selector"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="@dimen/button_icon_size"
+                android:layout_height="@dimen/button_icon_size"
+                android:src="@drawable/img_btn_events"
+                android:contentDescription="@string/btn_events" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_events"
+                android:textColor="@color/white"
+                android:textSize="@dimen/button_label_size"
+                android:layout_marginTop="@dimen/padding_small" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnClubs"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_gravity="fill"
+            android:layout_margin="@dimen/padding_small"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/btn_selector"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="@dimen/button_icon_size"
+                android:layout_height="@dimen/button_icon_size"
+                android:src="@drawable/img_btn_clubs"
+                android:contentDescription="@string/btn_clubs" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_clubs"
+                android:textColor="@color/white"
+                android:textSize="@dimen/button_label_size"
+                android:layout_marginTop="@dimen/padding_small" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnSupport"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_gravity="fill"
+            android:layout_margin="@dimen/padding_small"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/btn_selector"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="@dimen/button_icon_size"
+                android:layout_height="@dimen/button_icon_size"
+                android:src="@drawable/img_btn_support"
+                android:contentDescription="@string/btn_support" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_support"
+                android:textColor="@color/white"
+                android:textSize="@dimen/button_label_size"
+                android:layout_marginTop="@dimen/padding_small" />
+        </LinearLayout>
+    </GridLayout>
+</LinearLayout>
