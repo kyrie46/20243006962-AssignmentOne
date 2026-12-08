@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CampusLife</string>
+    <string name="main_title">Welcome to CampusLife - Your Pocket Guide to University of Waikato</string>
+    <string name="btn_facilities">Facilities</string>
+    <string name="btn_events">Events</string>
+    <string name="btn_clubs">Clubs</string>
+    <string name="btn_support">Support</string>
+</resources>
